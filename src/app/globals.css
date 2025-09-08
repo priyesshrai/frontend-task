@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --inter: "Inter", sans-serif;
+  --montserrat: "Montserrat", sans-serif;
+}
+
+@theme inline {
+  --font-inter: var(--inter);
+  --font-montserrat: var(--montserrat);
+}
+section {
+  position: relative;
+  width: 100%;
+  padding: 70px 0;
+}
+
+@media (max-width: 1024px) {
+  section {
+    padding: 45px 0;
+  }
+}
+@media (max-width: 768px) {
+  section {
+    padding: 30px 0;
+  }
+}
+
+a,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--inter);
+}
+p,
+span,
+button,
+li {
+  font-family: var(--montserrat);
+}
